@@ -4,6 +4,9 @@ An Arabic voice assistant for book discovery and library recommendations. The pr
 
 The assistant can listen to Arabic speech in the browser, send text turns to the backend, retrieve relevant books from `books.json`, and answer conversationally with book titles, categories, and shelf locations.
 
+<img width="1920" height="1200" alt="Screenshot 2026-04-29 161438_032232" src="https://github.com/user-attachments/assets/b6f95d80-86cd-4593-a7d9-582d3b94a9f2" />
+
+
 ## Features
 
 - Arabic voice-first assistant UI built with React and Vite.
